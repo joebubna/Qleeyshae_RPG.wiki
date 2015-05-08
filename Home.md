@@ -1,3 +1,5 @@
+Please see https://sites.google.com/site/mhccrpg/google-docs-scratch for the original (and better) formatted notes. What you see here is just a copy-paste.
+
 ##### Development Scratch Notes #####
 
 /* NOTE: Let's face it, there's no way we are going to be able
